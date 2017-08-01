@@ -1,0 +1,9 @@
+Welcome to the RMMV_PluginStudy wiki!
+=text=
+#H1:
+##!heading This is my first wiki!!! 
+aaaaaa<br>
+'''''this is small headin''''' 
+*||1||2
+|aa|dd
+__text__
